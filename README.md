@@ -9,9 +9,11 @@
 
 I'm an M.Sc. Artificial Intelligence & Machine Learning student with a background in Computer Science and Data Analytics. I enjoy building practical, end-to-end AI solutions that solve real-world problems.
 
-- 🎓 **M.Sc. Artificial Intelligence & Machine Learning** — CHRIST University, Bengaluru
-- 🎓 **B.Sc. (Hons.) Computer Science – Data Analytics** — Asia Pacific University, Malaysia
-- 📍 Bengaluru, India
+<p><img src="assets/education.svg" width="22" alt="Education"> <strong>M.Sc. Artificial Intelligence &amp; Machine Learning</strong><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CHRIST University, Bengaluru</p>
+<p><img src="assets/education.svg" width="22" alt="Education"> <strong>B.Sc. (Hons.) Computer Science – Data Analytics</strong><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Asia Pacific University, Malaysia</p>
+<p><img src="assets/location.svg" width="18" alt="Location"> Bengaluru, India</p>
 
 ## Tech Stack
 
